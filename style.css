@@ -1,0 +1,283 @@
+
+/* GENERAL SETTINGS */
+:root {
+    --black: #171717;
+    --offwhite: #f5f1e8;
+    --gold: #c5a253;
+    --grey: #a7a39b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--offwhite);
+    color: var(--black);
+    font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: rgba(23, 23, 23, 0.97);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar-brand span {
+    color: var(--gold);
+}
+
+.nav-link {
+    color: #ddd !important;
+    margin-left: 15px;
+    font-size: 13px;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+.navbar-toggler {
+    background: var(--offwhite);
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background: var(--black);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 140px 0 80px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+h2 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    color: #c2c2c2;
+    max-width: 570px;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.btn-gold,
+.btn-outline {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 25px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.btn-gold:hover {
+    background: white;
+    color: var(--black);
+}
+
+.btn-outline {
+    border: 1px solid var(--gold);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* PROFILE IMAGE */
+.profile-frame {
+    width: min(330px, 85%);
+    aspect-ratio: 4 / 5;
+    margin: auto;
+    border: 1px solid var(--gold);
+    padding: 12px;
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #343434;
+}
+
+.image-caption {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 20px;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 100px 0;
+}
+
+.section h2 {
+    font-size: clamp(36px, 5vw, 52px);
+    margin-bottom: 25px;
+}
+
+.about-content {
+    max-width: 800px;
+    color: #666;
+    line-height: 2;
+}
+
+/* SKILLS */
+.skills-section {
+    background: #ebe6dc;
+}
+
+.skill-card,
+.project-card,
+.experience-card {
+    background: white;
+    padding: 30px;
+    height: 100%;
+    border: 1px solid #e6dfd2;
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.skill-card h3,
+.project-card h3,
+.experience-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.skill-card p,
+.project-card p,
+.experience-card p,
+.experience-card li {
+    color: #777;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* EXPERIENCE */
+.experience-date,
+.project-card span {
+    color: #a27e35;
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.experience-card {
+    max-width: 800px;
+    border-left: 3px solid var(--gold);
+}
+
+.experience-card h4 {
+    font-size: 15px;
+    color: #927536;
+    margin-bottom: 20px;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+}
+
+/* PROJECTS */
+.project-placeholder {
+    background: var(--black);
+    color: var(--gold);
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+/* CONTACT */
+.contact-section {
+    background: var(--black);
+    color: white;
+}
+
+.contact-description {
+    color: #bbb;
+    margin: 20px 0 30px;
+}
+
+/* FOOTER */
+footer {
+    background: #101010;
+    color: #999;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
