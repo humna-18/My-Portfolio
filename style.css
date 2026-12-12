@@ -399,3 +399,22 @@ footer {
         transform: none;
     }
 }
+
+/* PROJECT LINKS */
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--black);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+    transition: 0.3s ease;
+}
+
+.project-link:hover {
+    color: #a27e35;
+    letter-spacing: 0.5px;
+}
